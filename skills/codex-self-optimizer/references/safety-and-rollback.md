@@ -2,6 +2,20 @@
 
 Use this reference before any file creation, write, move, delete, overwrite, or batch operation.
 
+## Contents
+
+- Backup Rule
+- Backup Verification
+- Required Pre-Write Notice
+- Exception Classification
+- Risk Levels
+- Batch Rollback Contract
+- Ordinary Document Retry Contract
+- Prompt Injection Defense
+- Privacy Filter
+- Team And Permission Safety
+- AGENTS.md Safety
+
 ## Backup Rule
 
 Before any change, create a backup or restore record for every file or path that may change. For a new path with no previous content, record that it did not exist before the run and document deletion as rollback.

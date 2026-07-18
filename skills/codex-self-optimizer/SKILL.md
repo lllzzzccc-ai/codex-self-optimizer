@@ -1,6 +1,6 @@
 ---
 name: codex-self-optimizer
-description: Use when the user wants Codex to optimize or rebuild working memory, AGENTS.md rules, skill strategy, workspace setup, personal-assistant behavior, prompt rules, or self-optimization across devices after memory resets, new skills, new logs, retrospectives, SOPs, project documents, or configuration changes.
+description: Use when the user wants Codex to optimize or rebuild working memory, AGENTS.md rules, skill strategy, workspace setup, personal-assistant behavior, prompt rules, or user-adaptive portable self-optimization after memory resets, new skills, logs, retrospectives, SOPs, project documents, or configuration changes.
 ---
 
 # Codex Self Optimizer

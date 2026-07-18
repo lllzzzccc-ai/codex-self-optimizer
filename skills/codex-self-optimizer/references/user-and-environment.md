@@ -2,6 +2,17 @@
 
 Use this reference to adapt optimization to the current user, device, available evidence, and environment maturity.
 
+## Contents
+
+- Goal Handling
+- Bootstrap Preflight
+- Scan Scope And Write Policy
+- User Classification
+- Environment Maturity
+- Workspace Missing
+- Path Discovery
+- Low Network Or No Network
+
 ## Goal Handling
 
 Start from the user's natural request. Do not force the user to choose a predefined target if the request is already actionable.

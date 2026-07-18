@@ -2,6 +2,21 @@
 
 Use this reference when deciding what to scan, what to trust, what to persist, and when external research is appropriate.
 
+## Contents
+
+- Source Priority
+- Default Scan Priority
+- Missing Evidence Fallback
+- Default Exclusions
+- External Research For Capability Gaps
+- External Evidence Isolation
+- Memory Types
+- Candidate Scoring
+- Globalization Gate
+- Lifecycle Labels
+- User Prompt Optimization
+- Skill Scan
+
 ## Source Priority
 
 1. Current explicit user instruction.
